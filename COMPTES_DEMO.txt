@@ -1,0 +1,17 @@
+KONGO DISTRIBUTION SARL — COMPTES DE DÉMONSTRATION
+Mot de passe commun pour tous les comptes : demo123
+
+Identifiant     Rôle
+admin           Administrateur
+dg             Directeur général
+commerce        Responsable commercial
+achats          Responsable des achats
+stock           Gestionnaire de stock
+caisse          Caissier
+compta          Comptable
+logistique      Responsable logistique
+client          Client Démo (boutique)
+vendeur         Caissier point de vente
+
+Ces identifiants sont fictifs et réservés à la démonstration locale.
+L’authentification du prototype n’est pas sécurisée pour la production.
